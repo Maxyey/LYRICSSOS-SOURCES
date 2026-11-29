@@ -4,14 +4,14 @@
   "titleTextColor": "default",
   "appTitleFontSize": 38,
   "titleFontSize": 38,
-  "appTitleFontFamily": "custom-blackdeath-personal-1790271661043",
-  "titleFontFamily": "custom-blackdeath-personal-1790271661043",
+  "appTitleFontFamily": "default",
+  "titleFontFamily": "default",
   "appTitleFontWeight": 50,
   "titleFontWeight": 50,
   "titleNeonEnabled": false,
   "titleNeonIntensity": 10,
   "titleNeonColor": "#10b981",
-  "titleLetterSpacing": 7,
+  "titleLetterSpacing": 2,
   "showBibleVerseRotator": true,
   "bibleVerses": [
     {
