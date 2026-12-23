@@ -975,9 +975,8 @@
       "audioUrl": "",
       "audioType": "audio",
       "version": "",
-      "key": "",
-      "scaleSet": false,
-      "originCategory": "sonadoba-nelc"
+      "key": "C",
+      "scaleSet": true
     },
     {
       "id": "2f0e5bda-1b56-4549-ac59-416f2c12d635",
@@ -2558,7 +2557,8 @@
       "audioType": "audio",
       "version": "",
       "key": "G",
-      "scaleSet": true
+      "scaleSet": true,
+      "originCategory": "youtube"
     },
     {
       "id": "1798049072012",
@@ -2581,5 +2581,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:35:14.452Z"
+  "lastUpdated": "2026-12-23T18:36:22.977Z"
 }
