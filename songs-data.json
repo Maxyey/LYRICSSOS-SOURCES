@@ -2455,16 +2455,17 @@
       "composer": "Other Ministry Collections",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "lyrics": "Prabhu tum aye is dharti par\nHum sabko jiwan deneko\nKitne sundar sisu, cheherepar\nHumbhi sisu banjayenge\nHa-- Ha-- Ha--\n*\nKhusia manao taliya bajao\nDil khulke gao mouj manao\nYeshu subh samachar (sunayenge)\nHa.... Ha--- Ha---\n**\nJalayenge deep hum sabke bich\nGayenge hum pracharenge hum\nHar dam (pracharenge) x2\nHa.... Ha... Ha--",
-      "tags": [
-        "Christmas"
-      ],
-      "audioUrl": "",
-      "audioType": "audio",
-      "version": "",
       "key": "",
       "scaleSet": false,
-      "originCategory": "others"
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
+      "tags": [
+        "Christmas",
+        "Hindi"
+      ],
+      "originCategory": "others",
+      "lyrics": "Prabhu tum aye is dharti par\nHum sabko jiwan deneko\nKitne sundar sisu, cheherepar\nHumbhi sisu banjayenge\nHa-- Ha-- Ha--\n*\nKhusia manao taliya bajao\nDil khulke gao mouj manao\nYeshu subh samachar (sunayenge)\nHa.... Ha--- Ha---\n**\nJalayenge deep hum sabke bich\nGayenge hum pracharenge hum\nHar dam (pracharenge) x2\nHa.... Ha... Ha--"
     },
     {
       "id": "1798045897910",
@@ -2571,5 +2572,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:28:14.947Z"
+  "lastUpdated": "2026-12-23T18:28:25.264Z"
 }
