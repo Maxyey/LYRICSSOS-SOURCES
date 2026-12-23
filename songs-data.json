@@ -2397,16 +2397,17 @@
       "composer": "Other Ministry Collections",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "lyrics": "Sørgoni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Besedi gømøthao rongjathao Sarijabai Jisua dinøi buhumao Jisua sarijabai, Bethlehem gamiao - 2\n\n1\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Ani-thani Biyø onthao bathao. Thanangdøng dana høgra naodrayao.\n\n2\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Gaoni somainaikhou Biyø nagaranan Phaphikhou bøkhangnø Biyø hasthainai.",
-      "tags": [
-        "Christmas"
-      ],
-      "audioUrl": "",
-      "audioType": "audio",
-      "version": "",
       "key": "",
       "scaleSet": false,
-      "originCategory": "others"
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
+      "tags": [
+        "Christmas",
+        "Bodo"
+      ],
+      "originCategory": "others",
+      "lyrics": "Sørgoni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Besedi gømøthao rongjathao Sarijabai Jisua dinøi buhumao Jisua sarijabai, Bethlehem gamiao - 2\n\n1\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Ani-thani Biyø onthao bathao. Thanangdøng dana høgra naodrayao.\n\n2\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Gaoni somainaikhou Biyø nagaranan Phaphikhou bøkhangnø Biyø hasthainai."
     },
     {
       "id": "1798032517759",
@@ -2582,5 +2583,5 @@
   ],
   "audioData": {},
   "total": 126,
-  "lastUpdated": "2026-12-23T18:26:15.345Z"
+  "lastUpdated": "2026-12-23T18:26:31.908Z"
 }
