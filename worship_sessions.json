@@ -110,5 +110,46 @@
         "customNotes": ""
       }
     ]
+  },
+  {
+    "id": "4a287ad9-d74d-4f3b-b1ae-da021e98b509",
+    "name": "CHRISTMAS 2026",
+    "creatorId": "admin",
+    "creatorName": "Administrator",
+    "createdAt": "2026-12-23T13:18:03.781Z",
+    "sessionMode": "event",
+    "isPublic": true,
+    "items": [
+      {
+        "id": "a489d3cd-62d1-4b7b-9073-0c2bc43c04b9",
+        "songId": "1791302125302",
+        "title": "Rongzani De Lwgwfwr Denwi Hai",
+        "customLabel": "Worship Song",
+        "customLyrics": ": : Rongzani De Lwgwfwr Denwi Hai\nJisu gotho sari jabai\nBwi... Goali noao : :\n\n*\nSanja desni jotishi fwra,\nSona-Rupha-Gondoros lananwi - 2\nBwi Jisugotho khou khulumdng - 2\n\n**\nBinw jwngni jiuni raja,\npaphi fwrkhow basainw sarijabai - 2\nFwi Jisugotho khou khulumni - 2",
+        "customScale": "",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
+        "id": "631da849-4b3e-4501-bf15-35696ca15e12",
+        "songId": "cfcd3b59-c63f-459d-a742-38ed2ec35b06",
+        "title": "Thu thangni, rongjalangni boibw",
+        "customLabel": "Worship Song",
+        "customLyrics": "Thu thangni, rongjalangni boibw\nDavidni bwi nwgwrao – 2\nMwsou goliao, bwi naodra sayao\nJisu gotho onthao-bathao - 2\n (A)\nGwnwkhw arw laokhar hanza\nJisu gothokhou khulumfwidwng – \nSomaina-romaina, gwjwusintharao\nSubungni gejerao gwjwnnai jathwng – 2\nJwngbw de rongza-mini mwsaglangni\n (B)\nIswr Afaya songsarkhou onnanwi\nJisu gothokhou jwngnw hwbai – \nBe songsara Jisu jwngnw\nBasaijanaini raha mwnbai - 2\nJwngbw de rongza-mini mwsaglangni",
+        "customScale": "",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
+        "id": "fa910c91-51d0-4008-bd6c-81f9afd6673b",
+        "songId": "1798031790305",
+        "title": "Baja bajaudai tapaiko aanganma",
+        "customLabel": "Worship Song",
+        "customLyrics": "Baja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\n1.\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nSu-sandesh jo sunai dinchhu Su-sandesh jo sunai dinchhu Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nHo Jai Jai Yeshu Geet gaudai Aayo ramaudai\n\n2.\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nDuniyako eutai jyoti Duniyako eutai jyoti Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nJai Jai Yeshu Geet gaudai Aayo ramaudai",
+        "customScale": "",
+        "customTempo": "",
+        "customNotes": ""
+      }
+    ]
   }
 ]
