@@ -1,7 +1,10 @@
 {
   "id": "7028224f-2367-4e3e-909a-41a0346037e4",
+  "serialNumber": 49,
   "title": "Immanuel jwngni Isor",
   "composer": "Mrinal Iswarari ",
+  "date": "2025-05-04T07:43:13.179Z",
+  "composeDate": "0001-01-01",
   "lyrics": "Immanuel jwngni Isor -4\nPapifwrkhou basainw jwnwm labai be\nBwithelhemni bwi goali no-ao-2\n(A)\nRaobw gwijaya Nwngha\nBe buhum bikayao -2\nBima-Bifa arw Jiuni Raja -2\nBwithelhemni bwi goali no-ao\n",
   "tags": [
     "BODO",
@@ -9,8 +12,7 @@
   ],
   "audioUrl": "",
   "audioType": "audio",
-  "composeDate": "0001-01-01",
-  "version": "Standard Version",
-  "serialNumber": 49,
-  "date": "2025-05-04T07:43:13.179Z"
+  "version": "",
+  "key": "C",
+  "scaleSet": true
 }
