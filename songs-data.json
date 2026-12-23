@@ -2474,16 +2474,16 @@
       "composer": "YouTube Gospel Collection",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "lyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi...",
+      "key": "",
+      "scaleSet": false,
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
       "tags": [
         "Worship"
       ],
-      "audioUrl": "",
-      "audioType": "audio",
-      "version": "",
-      "key": "",
-      "scaleSet": false,
-      "originCategory": "youtube"
+      "originCategory": "youtube",
+      "lyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi..."
     },
     {
       "id": "1798046301474",
@@ -2572,5 +2572,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:28:25.264Z"
+  "lastUpdated": "2026-12-23T18:28:31.907Z"
 }
