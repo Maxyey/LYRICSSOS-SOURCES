@@ -1,6 +1,24 @@
 {
   "songs": [
     {
+      "id": "1798032176670",
+      "serialNumber": 116,
+      "title": "Sørgoni bibara hayao barphøibai",
+      "composer": "Other Ministry Collections",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "key": "",
+      "scaleSet": false,
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
+      "tags": [
+        "Christmas"
+      ],
+      "originCategory": "others",
+      "lyrics": "Sørgoni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Besedi gømøthao rongjathao Sarijabai Jisua dinøi buhumao Jisua sarijabai, Bethlehem gamiao - 2\n\n1\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Ani-thani Biyø onthao bathao. Thanangdøng dana høgra naodrayao.\n\n2\nSørgøni bibara hayao barphøibai Nokhrangni Rajaya mansi japhøibai Gaoni somainaikhou Biyø nagaranan Phaphikhou bøkhangnø Biyø hasthainai."
+    },
+    {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
       "serialNumber": 1,
       "title": "Aaj maha paritran bhai",
@@ -2392,6 +2410,6 @@
     }
   ],
   "audioData": {},
-  "total": 115,
-  "lastUpdated": "2026-12-23T13:18:46.966Z"
+  "total": 116,
+  "lastUpdated": "2026-12-23T13:23:01.932Z"
 }
