@@ -1,24 +1,6 @@
 {
   "songs": [
     {
-      "id": "1798031790305",
-      "serialNumber": 115,
-      "title": "Baja bajaudai tapaiko aanganma",
-      "composer": "YouTube Gospel Collection",
-      "date": "2026-12-23",
-      "composeDate": "2026-12-23",
-      "key": "",
-      "scaleSet": false,
-      "version": "",
-      "audioType": "audio",
-      "audioUrl": "",
-      "tags": [
-        "Christmas"
-      ],
-      "originCategory": "others",
-      "lyrics": "Baja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\n1.\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nSu-sandesh jo sunai dinchhu Su-sandesh jo sunai dinchhu Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nHo Jai Jai Yeshu Geet gaudai Aayo ramaudai\n\n2.\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nDuniyako eutai jyoti Duniyako eutai jyoti Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nJai Jai Yeshu Geet gaudai Aayo ramaudai"
-    },
-    {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
       "serialNumber": 1,
       "title": "Aaj maha paritran bhai",
@@ -2313,9 +2295,8 @@
       "audioUrl": "",
       "audioType": "audio",
       "version": "",
-      "key": "",
-      "scaleSet": false,
-      "originCategory": "sonadoba-nelc"
+      "key": "F#",
+      "scaleSet": true
     },
     {
       "id": "1791302955898",
@@ -2389,9 +2370,27 @@
       "key": "Am",
       "scaleSet": true,
       "originCategory": "sonadoba-nelc"
+    },
+    {
+      "id": "1798031790305",
+      "serialNumber": 115,
+      "title": "Baja bajaudai tapaiko aanganma",
+      "composer": "YouTube Gospel Collection",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Baja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai aayo ramaudai Ho Jai Jai Yeshu geet gaudai aayo ramaudai\n\n1.\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nNakkale ra haasale, ae gore kaale Chinnu parchha Yeshu lai timi hami sabale\n\nSu-sandesh jo sunai dinchhu Su-sandesh jo sunai dinchhu Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nHo Jai Jai Yeshu Geet gaudai Aayo ramaudai\n\n2.\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nNakkali ra haasali, ae gori kaali Hidnu parchha sabaile ukaali ra okaali\n\nDuniyako eutai jyoti Duniyako eutai jyoti Yeshu hai janme yo paapi sansaarma\n\nBaja bajaudai tapaiko aanganma Jai Jai Yeshu geet gaudai Aayo ramaudai\n\nJai Jai Yeshu Geet gaudai Aayo ramaudai",
+      "tags": [
+        "Christmas"
+      ],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "youtube"
     }
   ],
   "audioData": {},
   "total": 115,
-  "lastUpdated": "2026-12-23T13:16:33.183Z"
+  "lastUpdated": "2026-12-23T13:18:25.060Z"
 }
