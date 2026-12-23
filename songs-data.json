@@ -2530,14 +2530,16 @@
       "composer": "YouTube Gospel Collection",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)",
-      "tags": [],
-      "audioUrl": "",
-      "audioType": "audio",
-      "version": "",
       "key": "",
       "scaleSet": false,
-      "originCategory": "youtube"
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
+      "tags": [
+        "Sadri"
+      ],
+      "originCategory": "youtube",
+      "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)"
     },
     {
       "id": "1798048166064",
@@ -2579,5 +2581,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:31:25.041Z"
+  "lastUpdated": "2026-12-23T18:31:36.709Z"
 }
