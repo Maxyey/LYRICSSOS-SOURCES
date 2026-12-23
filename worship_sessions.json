@@ -125,7 +125,7 @@
         "id": "007f3fe9-afda-4df6-8ece-dd8b24c00f3d",
         "songId": "1798032344653",
         "title": "Door Ek Thaaraa Jaa Rahaa Hai",
-        "customLabel": "Worship Song",
+        "customLabel": "Pre Christmas",
         "customLyrics": "Door Ek Thaaraa Jaa Rahaa Hai\nPahuchegaa Ek Din Bethlahem Ko\nHam Bhee Chalenge Peeche Uske\nDandvath Karenge Kreesth Yeshu Ko \n*\nAayaa Bachaane Ko Hame\nDoobe The Jab Ham Paapo Mein (2)\nYe Baath Samjho Man Phiraavo (2)   \nKyo Aayaa Jag Me Pyaaraa Maseeh \n**\nAayegaa Phir Se Maseeh\nChinho Ko Dekho Poore Hothe (2)\nNyaay Karegaa Aakar Hamaaraa (2)\nNyaay Kaa Din Ab Nikat Aayaa",
         "customScale": "A",
         "customTempo": "",
@@ -147,7 +147,7 @@
         "title": "Garbwbai nwng swrgwkou",
         "customLabel": "Worship Song",
         "customLyrics": "Garbwbai nwng swrgwkou -2\nFaibai haoria mohorao\nBe buhumao -2\n1.\nNijwm gusu horao\nSarijafaibai goli noao\nPhutu jabai naodra sayao\n2.\nMwnakwi mwjang jaiga\nJafwinangbai bi alai silai\nJwng subungni pap bansonw",
-        "customScale": "",
+        "customScale": "G",
         "customTempo": "",
         "customNotes": ""
       },
@@ -157,6 +157,16 @@
         "title": "Prabhu tum aye is dharti par",
         "customLabel": "Worship Song",
         "customLyrics": "Prabhu tum aye is dharti par\nHum sabko jiwan deneko\nKitne sundar sisu, cheherepar\nHumbhi sisu banjayenge\nHa-- Ha-- Ha--\n*\nKhusia manao taliya bajao\nDil khulke gao mouj manao\nYeshu subh samachar (sunayenge)\nHa.... Ha--- Ha---\n**\nJalayenge deep hum sabke bich\nGayenge hum pracharenge hum\nHar dam (pracharenge) x2\nHa.... Ha... Ha--",
+        "customScale": "",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
+        "id": "f17696ea-d022-4387-a6ba-99b268536cf1",
+        "songId": "1798046301474",
+        "title": "Raja Yeshu aye hai",
+        "customLabel": "Worship Song",
+        "customLyrics": "Raja Yeshu aye hai\nSab milkar gayenge\nTali bajayenge -2\n\nKusiya manao -2\nChinta choro stuti karo -2\n*\nTum mango woh sunega\nKhami ghatiko pura karega\nDilse bulane wallonke\nDilme ayega.\n**\nKaruna me abwal hai\nMafi me kabil hai\nPass tere rehete hai woh\nTu bhi pass ah",
         "customScale": "",
         "customTempo": "",
         "customNotes": ""
@@ -172,12 +182,32 @@
         "customNotes": ""
       },
       {
+        "id": "1b539c79-de57-4bf4-b1dd-bb71a019e403",
+        "songId": "1798045528103",
+        "title": "Yeshu mashi hai janma",
+        "customLabel": "Worship Song",
+        "customLyrics": "Yeshu mashi hai janma\nGaye milkar nagma\nCharni me dekho southa\nPhirbhi kabhi nahi rotha\n+\nSuraj nikal ayein tara\nJisne kiya ye ishara\nDayudki nagari me janma\nFaida mujhe hamara\n++\nUnhine majamse tara\nMahamulya bankar aya\nAya hain darti ka raja\nJagatka udhar karta.",
+        "customScale": "",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
         "id": "a489d3cd-62d1-4b7b-9073-0c2bc43c04b9",
         "songId": "1791302125302",
         "title": "Rongzani De Lwgwfwr Denwi Hai",
         "customLabel": "Worship Song",
         "customLyrics": ": : Rongzani De Lwgwfwr Denwi Hai\nJisu gotho sari jabai\nBwi... Goali noao : :\n\n*\nSanja desni jotishi fwra,\nSona-Rupha-Gondoros lananwi - 2\nBwi Jisugotho khou khulumdng - 2\n\n**\nBinw jwngni jiuni raja,\npaphi fwrkhow basainw sarijabai - 2\nFwi Jisugotho khou khulumni - 2",
         "customScale": "F#",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
+        "id": "9d60398f-f5e8-4320-b204-4de9d244ca74",
+        "songId": "7028224f-2367-4e3e-909a-41a0346037e4",
+        "title": "Immanuel jwngni Isor",
+        "customLabel": "Worship Song",
+        "customLyrics": "Immanuel jwngni Isor -4\nPapifwrkhou basainw jwnwm labai be\nBwithelhemni bwi goali no-ao-2\n(A)\nRaobw gwijaya Nwngha\nBe buhum bikayao -2\nBima-Bifa arw Jiuni Raja -2\nBwithelhemni bwi goali no-ao\n",
+        "customScale": "C",
         "customTempo": "",
         "customNotes": ""
       },
@@ -192,42 +222,12 @@
         "customNotes": ""
       },
       {
-        "id": "1b539c79-de57-4bf4-b1dd-bb71a019e403",
-        "songId": "1798045528103",
-        "title": "Yeshu mashi hai janma",
-        "customLabel": "Worship Song",
-        "customLyrics": "Yeshu mashi hai janma\nGaye milkar nagma\nCharni me dekho southa\nPhirbhi kabhi nahi rotha\n+\nSuraj nikal ayein tara\nJisne kiya ye ishara\nDayudki nagari me janma\nFaida mujhe hamara\n++\nUnhine majamse tara\nMahamulya bankar aya\nAya hain darti ka raja\nJagatka udhar karta.",
-        "customScale": "",
-        "customTempo": "",
-        "customNotes": ""
-      },
-      {
         "id": "2e8b896e-25da-438f-b089-a230e5bbb498",
         "songId": "1798046867360",
         "title": "Rongjayu jwngni gwswa",
         "customLabel": "Worship Song",
         "customLyrics": "Rongjayu jwngni gwswa\nMwsayw jwngni jiua\nSarijabai Forbu Jisua ----\nHayao fwibai jiuni rajaya -2\n*\nAndaibaimwn, gwdaoswrao nwng gwiaiao\nRaha mwnbai, fwinaikhai nwng\nJwngni rwikati jiuao\nKamsiasw saglwbdwngmwn be buhumao\nFwjang horbai dinwi nwngw\nNwngni bwi gwjwn Srangkhou\nBaknaini de jwng Forbukou\nRujabni Halleluya - Halleluya\n**\nDukutia mengnai swinai nwngswr boibw\nGwjwn hwgwn rongja hwgwn\nJiuni Lama dinthigwn\nNajaoywbla fwthaiywbla be Jisukou\nRongja baja thangnw mwngwn\nSanse swrgw raijwao\nFwidw ~~ O lwgwfwr\nDinwini geder sanao",
         "customScale": "A",
-        "customTempo": "",
-        "customNotes": ""
-      },
-      {
-        "id": "9d60398f-f5e8-4320-b204-4de9d244ca74",
-        "songId": "7028224f-2367-4e3e-909a-41a0346037e4",
-        "title": "Immanuel jwngni Isor",
-        "customLabel": "Worship Song",
-        "customLyrics": "Immanuel jwngni Isor -4\nPapifwrkhou basainw jwnwm labai be\nBwithelhemni bwi goali no-ao-2\n(A)\nRaobw gwijaya Nwngha\nBe buhum bikayao -2\nBima-Bifa arw Jiuni Raja -2\nBwithelhemni bwi goali no-ao\n",
-        "customScale": "",
-        "customTempo": "",
-        "customNotes": ""
-      },
-      {
-        "id": "f17696ea-d022-4387-a6ba-99b268536cf1",
-        "songId": "1798046301474",
-        "title": "Raja Yeshu aye hai",
-        "customLabel": "Worship Song",
-        "customLyrics": "Raja Yeshu aye hai\nSab milkar gayenge\nTali bajayenge -2\n\nKusiya manao -2\nChinta choro stuti karo -2\n*\nTum mango woh sunega\nKhami ghatiko pura karega\nDilse bulane wallonke\nDilme ayega.\n**\nKaruna me abwal hai\nMafi me kabil hai\nPass tere rehete hai woh\nTu bhi pass ah",
-        "customScale": "",
         "customTempo": "",
         "customNotes": ""
       },
@@ -247,16 +247,6 @@
         "title": "Prabhu mor sangi re, haay re mor sangi re",
         "customLabel": "Worship Song",
         "customLyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)",
-        "customScale": "",
-        "customTempo": "",
-        "customNotes": ""
-      },
-      {
-        "id": "01821b5c-a7d4-458c-87d3-d855afdb6173",
-        "songId": "e783eae0-7586-400b-816d-af1976366279",
-        "title": "Aya vo jagat mein",
-        "customLabel": "Worship Song",
-        "customLyrics": "Aaya vo jagat mein, paapiyon ko karne paritran\nLaya vo jeevan deep sansar ko karne ujjala -2\nMarg vahi, satya vahi, jeevan bhi vahi hai -2\n(A)\nVo vahi Masi hai jo aane wala\nVo vahi Masi hai jo bachane wala -2\nSwarg uska, dharti bhi, sabka vahi hai rakha wala\n(B)\nDukh uthaya Prabhu ne, taaki hamen mukti mile\nBalidan hua Ishu ne, taise hamen jeevan mile-2\nMukti vahi hai, jeevan bhi, sabka vahi hai rakha wala",
         "customScale": "",
         "customTempo": "",
         "customNotes": ""
