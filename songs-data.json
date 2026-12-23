@@ -976,7 +976,8 @@
       "audioType": "audio",
       "version": "",
       "key": "C",
-      "scaleSet": true
+      "scaleSet": true,
+      "originCategory": "sonadoba-nelc"
     },
     {
       "id": "2f0e5bda-1b56-4549-ac59-416f2c12d635",
@@ -2405,8 +2406,8 @@
       "audioUrl": "",
       "audioType": "audio",
       "version": "",
-      "key": "",
-      "scaleSet": false,
+      "key": "C",
+      "scaleSet": true,
       "originCategory": "others"
     },
     {
@@ -2581,5 +2582,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:36:22.977Z"
+  "lastUpdated": "2026-12-23T18:36:38.595Z"
 }
