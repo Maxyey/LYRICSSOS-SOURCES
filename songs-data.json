@@ -1,9 +1,9 @@
 {
   "songs": [
     {
-      "id": "1798046301474",
-      "serialNumber": 121,
-      "title": "Raja Yeshu aye hai",
+      "id": "1798046867360",
+      "serialNumber": 122,
+      "title": "Rongjaya jwngni gwswa",
       "composer": "Other Ministry Collections",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
@@ -12,9 +12,11 @@
       "version": "",
       "audioType": "audio",
       "audioUrl": "",
-      "tags": [],
+      "tags": [
+        "Christmas"
+      ],
       "originCategory": "others",
-      "lyrics": "Raja Yeshu aye hai\nSab milkar gayenge\nTali bajayenge -2\n\nKusiya manao -2\nChinta choro stuti karo -2\n*\nTum mango woh sunega\nKhami ghatiko pura karega\nDilse bulane wallonke\nDilme ayega.\n**\nKaruna me abwal hai\nMafi me kabil hai\nPass tere rehete hai woh\nTu bhi pass ah"
+      "lyrics": "Rongjaya jwngni gwswa\nMwsayw jwngni jiua\nSarijabai Forbu Jisua ----\nHayao fwibai jiuni rajaya -2\n*\nAndaibaimwn, gwdaoswrao nwng gwiaiao\nRaha mwnbai, fwinaikhai nwng\nJwngni rwikati jiuao\nKamsiasw saglwbdwngmwn be buhumao\nFwjang horbai dinwi nwngw\nNwngni bwi gwjwn Srangkhou\nBaknaini de jwng Forbukou\nRujabni Halleluya - Halleluya\n**\nDukutia mengnai swinai nwngswr boibw\nGwjwn hwgwn rongja hwgwn\nJiuni Lama dinthigwn\nNajaoywbla fwthaiywbla be Jisukou\nRongja baja thangnw mwngwn\nSanse swrgw raijwao\nFwidw ~~ O lwgwfwr\nDinwini geder sanao"
     },
     {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
@@ -2507,9 +2509,25 @@
       "key": "",
       "scaleSet": false,
       "originCategory": "youtube"
+    },
+    {
+      "id": "1798046301474",
+      "serialNumber": 121,
+      "title": "Raja Yeshu aye hai",
+      "composer": "Other Ministry Collections",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Raja Yeshu aye hai\nSab milkar gayenge\nTali bajayenge -2\n\nKusiya manao -2\nChinta choro stuti karo -2\n*\nTum mango woh sunega\nKhami ghatiko pura karega\nDilse bulane wallonke\nDilme ayega.\n**\nKaruna me abwal hai\nMafi me kabil hai\nPass tere rehete hai woh\nTu bhi pass ah",
+      "tags": [],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "others"
     }
   ],
   "audioData": {},
-  "total": 122,
-  "lastUpdated": "2026-12-23T17:18:24.964Z"
+  "total": 123,
+  "lastUpdated": "2026-12-23T17:27:50.554Z"
 }
