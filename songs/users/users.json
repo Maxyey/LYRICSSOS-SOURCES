@@ -39,5 +39,14 @@
     "role": "editor",
     "isSonadobaMember": true,
     "createdAt": "2026-10-23T11:26:25.143Z"
+  },
+  {
+    "id": "user-1798034779060",
+    "name": "Manzil",
+    "email": "Manjil@123",
+    "password": "manzilghj",
+    "role": "user",
+    "isSonadobaMember": true,
+    "createdAt": "2026-12-23T14:06:19.060Z"
   }
 ]
