@@ -192,22 +192,22 @@
         "customNotes": ""
       },
       {
-        "id": "fa04ea97-8b98-49d2-a527-4c79ab34dc3e",
-        "songId": "1798045897910",
-        "title": "Yeshu tera Naam sabse ooncha hai",
-        "customLabel": "Worship Song",
-        "customLyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi...",
-        "customScale": "",
-        "customTempo": "",
-        "customNotes": ""
-      },
-      {
         "id": "0a397b8b-f209-4e12-a988-5881b5e59f90",
         "songId": "1798046867360",
         "title": "Rongjaya jwngni gwswa",
         "customLabel": "Worship Song",
         "customLyrics": "Rongjaya jwngni gwswa\nMwsayw jwngni jiua\nSarijabai Forbu Jisua ----\nHayao fwibai jiuni rajaya -2\n*\nAndaibaimwn, gwdaoswrao nwng gwiaiao\nRaha mwnbai, fwinaikhai nwng\nJwngni rwikati jiuao\nKamsiasw saglwbdwngmwn be buhumao\nFwjang horbai dinwi nwngw\nNwngni bwi gwjwn Srangkhou\nBaknaini de jwng Forbukou\nRujabni Halleluya - Halleluya\n**\nDukutia mengnai swinai nwngswr boibw\nGwjwn hwgwn rongja hwgwn\nJiuni Lama dinthigwn\nNajaoywbla fwthaiywbla be Jisukou\nRongja baja thangnw mwngwn\nSanse swrgw raijwao\nFwidw ~~ O lwgwfwr\nDinwini geder sanao",
         "customScale": "A",
+        "customTempo": "",
+        "customNotes": ""
+      },
+      {
+        "id": "fa04ea97-8b98-49d2-a527-4c79ab34dc3e",
+        "songId": "1798045897910",
+        "title": "Yeshu tera Naam sabse ooncha hai",
+        "customLabel": "Worship Song",
+        "customLyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi...",
+        "customScale": "",
         "customTempo": "",
         "customNotes": ""
       },
