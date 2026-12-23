@@ -1954,8 +1954,8 @@
       "audioUrl": "",
       "audioType": "audio",
       "version": "",
-      "key": "",
-      "scaleSet": false,
+      "key": "A",
+      "scaleSet": true,
       "originCategory": "sonadoba-nelc"
     },
     {
@@ -2296,7 +2296,8 @@
       "audioType": "audio",
       "version": "",
       "key": "F#",
-      "scaleSet": true
+      "scaleSet": true,
+      "originCategory": "sonadoba-nelc"
     },
     {
       "id": "1791302955898",
@@ -2392,5 +2393,5 @@
   ],
   "audioData": {},
   "total": 115,
-  "lastUpdated": "2026-12-23T13:18:25.060Z"
+  "lastUpdated": "2026-12-23T13:18:35.221Z"
 }
