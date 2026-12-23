@@ -2535,9 +2535,7 @@
       "version": "",
       "audioType": "audio",
       "audioUrl": "",
-      "tags": [
-        "Folk"
-      ],
+      "tags": [],
       "originCategory": "youtube",
       "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)"
     },
@@ -2578,5 +2576,5 @@
   ],
   "audioData": {},
   "total": 125,
-  "lastUpdated": "2026-12-23T18:29:12.126Z"
+  "lastUpdated": "2026-12-23T18:29:33.055Z"
 }
