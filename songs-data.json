@@ -2386,12 +2386,12 @@
       "audioUrl": "",
       "audioType": "audio",
       "version": "",
-      "key": "",
-      "scaleSet": false,
+      "key": "F",
+      "scaleSet": true,
       "originCategory": "youtube"
     }
   ],
   "audioData": {},
   "total": 115,
-  "lastUpdated": "2026-12-23T13:18:35.221Z"
+  "lastUpdated": "2026-12-23T13:18:45.188Z"
 }
