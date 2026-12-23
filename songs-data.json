@@ -2415,14 +2415,17 @@
       "composer": "YouTube Gospel Collection",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "lyrics": "Door Ek Thaaraa Jaa Rahaa Hai\nPahuchegaa Ek Din Bethlahem Ko\nHam Bhee Chalenge Peeche Uske\nDandvath Karenge Kreesth Yeshu Ko    \n\nMariyam Kaa Betaa Vo Hai\nCharnee Me Jo Aaj Aayaa Hai (2)\nThaare Aakaash Jal Kushiyaa Manaathe\nVo Hee Hamaraa Raajaa Hai (2)    \n\nAayaa Bachaane Ko Hame\nDoobe The Jab Ham Paapo Mein (2)\nYe Baath Samjho Man Phiraavo\nKyo Aayaa Jag Me Pyaaraa Maseeh (2)    \n\nAayegaa Phir Se Maseeh\nChinho Ko Dekho Poore Hothe (2)\nNyaay Karegaa Aakar Hamaaraa\nNyaay Kaa Din Ab Nikat Aayaa (2)",
-      "tags": [],
-      "audioUrl": "",
-      "audioType": "audio",
-      "version": "",
       "key": "F",
       "scaleSet": true,
-      "originCategory": "youtube"
+      "version": "",
+      "audioType": "audio",
+      "audioUrl": "",
+      "tags": [
+        "Christmas",
+        "Hindi"
+      ],
+      "originCategory": "youtube",
+      "lyrics": "Door Ek Thaaraa Jaa Rahaa Hai\nPahuchegaa Ek Din Bethlahem Ko\nHam Bhee Chalenge Peeche Uske\nDandvath Karenge Kreesth Yeshu Ko    \n\nMariyam Kaa Betaa Vo Hai\nCharnee Me Jo Aaj Aayaa Hai (2)\nThaare Aakaash Jal Kushiyaa Manaathe\nVo Hee Hamaraa Raajaa Hai (2)    \n\nAayaa Bachaane Ko Hame\nDoobe The Jab Ham Paapo Mein (2)\nYe Baath Samjho Man Phiraavo\nKyo Aayaa Jag Me Pyaaraa Maseeh (2)    \n\nAayegaa Phir Se Maseeh\nChinho Ko Dekho Poore Hothe (2)\nNyaay Karegaa Aakar Hamaaraa\nNyaay Kaa Din Ab Nikat Aayaa (2)"
     },
     {
       "id": "1798032344653",
@@ -2579,5 +2582,5 @@
   ],
   "audioData": {},
   "total": 126,
-  "lastUpdated": "2026-12-23T18:25:48.069Z"
+  "lastUpdated": "2026-12-23T18:26:15.345Z"
 }
