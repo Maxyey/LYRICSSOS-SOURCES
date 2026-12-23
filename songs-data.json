@@ -1,45 +1,9 @@
 {
   "songs": [
     {
-      "id": "1798045897910",
-      "serialNumber": 120,
-      "title": "Yeshu tera Naam sabse ooncha hai",
-      "composer": "YouTube Gospel Collection",
-      "date": "2026-12-23",
-      "composeDate": "2026-12-23",
-      "key": "",
-      "scaleSet": false,
-      "version": "",
-      "audioType": "audio",
-      "audioUrl": "",
-      "tags": [
-        "Worship"
-      ],
-      "originCategory": "youtube",
-      "lyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi..."
-    },
-    {
-      "id": "1798045697447",
-      "serialNumber": 119,
-      "title": "Prabhu tum aye is dharti par",
-      "composer": "Other Ministry Collections",
-      "date": "2026-12-23",
-      "composeDate": "2026-12-23",
-      "key": "",
-      "scaleSet": false,
-      "version": "",
-      "audioType": "audio",
-      "audioUrl": "",
-      "tags": [
-        "Christmas"
-      ],
-      "originCategory": "others",
-      "lyrics": "Prabhu tum aye is dharti par\nHum sabko jiwan deneko\nKitne sundar sisu, cheherepar\nHumbhi sisu banjayenge\nHa-- Ha-- Ha--\n*\nKhusia manao taliya bajao\nDil khulke gao mouj manao\nYeshu subh samachar (sunayenge)\nHa.... Ha--- Ha---\n**\nJalayenge deep hum sabke bich\nGayenge hum pracharenge hum\nHar dam (pracharenge) x2\nHa.... Ha... Ha--"
-    },
-    {
-      "id": "1798045528103",
-      "serialNumber": 118,
-      "title": "Yeshu mashi hai janma",
+      "id": "1798046301474",
+      "serialNumber": 121,
+      "title": "Raja Yeshu aye hai",
       "composer": "Other Ministry Collections",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
@@ -50,7 +14,7 @@
       "audioUrl": "",
       "tags": [],
       "originCategory": "others",
-      "lyrics": "Yeshu mashi hai janma\nGaye milkar nagma\nCharni me dekho southa\nPhirbhi kabhi nahi rotha\n+\nSuraj nikal ayein tara\nJisne kiya ye ishara\nDayudki nagari me janma\nFaida mujhe hamara\n++\nUnhine majamse tara\nMahamulya bankar aya\nAya hain darti ka raja\nJagatka udhar karta."
+      "lyrics": "Raja Yeshu aye hai\nSab milkar gayenge\nTali bajayenge -2\n\nKusiya manao -2\nChinta choro stuti karo -2\n*\nTum mango woh sunega\nKhami ghatiko pura karega\nDilse bulane wallonke\nDilme ayega.\n**\nKaruna me abwal hai\nMafi me kabil hai\nPass tere rehete hai woh\nTu bhi pass ah"
     },
     {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
@@ -2491,9 +2455,61 @@
       "key": "A",
       "scaleSet": true,
       "originCategory": "youtube"
+    },
+    {
+      "id": "1798045528103",
+      "serialNumber": 118,
+      "title": "Yeshu mashi hai janma",
+      "composer": "Other Ministry Collections",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Yeshu mashi hai janma\nGaye milkar nagma\nCharni me dekho southa\nPhirbhi kabhi nahi rotha\n+\nSuraj nikal ayein tara\nJisne kiya ye ishara\nDayudki nagari me janma\nFaida mujhe hamara\n++\nUnhine majamse tara\nMahamulya bankar aya\nAya hain darti ka raja\nJagatka udhar karta.",
+      "tags": [],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "others"
+    },
+    {
+      "id": "1798045697447",
+      "serialNumber": 119,
+      "title": "Prabhu tum aye is dharti par",
+      "composer": "Other Ministry Collections",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Prabhu tum aye is dharti par\nHum sabko jiwan deneko\nKitne sundar sisu, cheherepar\nHumbhi sisu banjayenge\nHa-- Ha-- Ha--\n*\nKhusia manao taliya bajao\nDil khulke gao mouj manao\nYeshu subh samachar (sunayenge)\nHa.... Ha--- Ha---\n**\nJalayenge deep hum sabke bich\nGayenge hum pracharenge hum\nHar dam (pracharenge) x2\nHa.... Ha... Ha--",
+      "tags": [
+        "Christmas"
+      ],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "others"
+    },
+    {
+      "id": "1798045897910",
+      "serialNumber": 120,
+      "title": "Yeshu tera Naam sabse ooncha hai",
+      "composer": "YouTube Gospel Collection",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Yeshu tera Naam sabse ooncha hai\n\nJis naam me hai mukti\nJis naam me hai shakti\nJis naam me hai shanti\nDeta voh naam changai\n\nJis naam me hai zindagi\nYeshu hai wo naam\nJis naam me hai bandagi\nYeshu hai wo naam\nYeshu tera naam ----....\n*\nBimari se, garibi se\nShrapon se he chudatha\nVa naam he jo andhon ko\nRaushni bhi he deta.\n\nJis naam me hai zindagi...",
+      "tags": [
+        "Worship"
+      ],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "youtube"
     }
   ],
   "audioData": {},
-  "total": 121,
-  "lastUpdated": "2026-12-23T17:11:40.887Z"
+  "total": 122,
+  "lastUpdated": "2026-12-23T17:18:24.964Z"
 }
