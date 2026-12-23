@@ -1,38 +1,20 @@
 {
   "songs": [
     {
-      "id": "1798048166064",
-      "serialNumber": 124,
-      "title": "Garbwbai nwng swrgwkou",
+      "id": "1798049072012",
+      "serialNumber": 125,
+      "title": "Dil Apan ke Pinjra Banabu",
       "composer": "YouTube Gospel Collection",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
-      "key": "",
-      "scaleSet": false,
-      "version": "",
-      "audioType": "audio",
-      "audioUrl": "",
-      "tags": [
-        "Christmas"
-      ],
-      "originCategory": "youtube",
-      "lyrics": "Garbwbai nwng swrgwkou -2\nFaibai haoria mohorao\nBe buhumao -2\n1.\nNijwm gusu horao\nSarijafaibai goli noao\nPhutu jabai naodra sayao\n2.\nMwnakwi mwjang jaiga\nJafwinangbai bi alai silai\nJwng subungni pap bansonw"
-    },
-    {
-      "id": "1798047949120",
-      "serialNumber": 123,
-      "title": "Prabhu mor sangi re, haay re mor sangi re",
-      "composer": "YouTube Gospel Collection",
-      "date": "2026-12-23",
-      "composeDate": "2026-12-23",
-      "key": "",
-      "scaleSet": false,
+      "key": "F#",
+      "scaleSet": true,
       "version": "",
       "audioType": "audio",
       "audioUrl": "",
       "tags": [],
       "originCategory": "youtube",
-      "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)"
+      "lyrics": "Dil Apan ke Pinjra Banabu\nHe Yeshu Raur Ke Basabu\nHai re Daiya Piyo Mainu Lekhe\n1.\nSona Kar Pinjra Roopa Kar Katora\nRakhbo Moy Sajaye Sawraye\nRakhbo Moy Sajaye Sawraye\nDil Apan ke......\n2.\nDino Rati Karbu Moye Bas Tore Seva\nRakhbo moye Subha Aur Sham\nLebo Moye Bas Tore Naam\nDil Apan ke....\n3.\nTor Vachan Ke Prabhu Dil Me Jogabu\nRakhbo Moye Man Me Basaye\nRakhbo Moye Dil Me Sajaye\nDil Apan ke..."
     },
     {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
@@ -2559,9 +2541,43 @@
       "key": "A",
       "scaleSet": true,
       "originCategory": "others"
+    },
+    {
+      "id": "1798047949120",
+      "serialNumber": 123,
+      "title": "Prabhu mor sangi re, haay re mor sangi re",
+      "composer": "YouTube Gospel Collection",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)",
+      "tags": [],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "youtube"
+    },
+    {
+      "id": "1798048166064",
+      "serialNumber": 124,
+      "title": "Garbwbai nwng swrgwkou",
+      "composer": "YouTube Gospel Collection",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Garbwbai nwng swrgwkou -2\nFaibai haoria mohorao\nBe buhumao -2\n1.\nNijwm gusu horao\nSarijafaibai goli noao\nPhutu jabai naodra sayao\n2.\nMwnakwi mwjang jaiga\nJafwinangbai bi alai silai\nJwng subungni pap bansonw",
+      "tags": [
+        "Christmas"
+      ],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "youtube"
     }
   ],
   "audioData": {},
-  "total": 125,
-  "lastUpdated": "2026-12-23T17:54:19.534Z"
+  "total": 126,
+  "lastUpdated": "2026-12-23T18:04:35.103Z"
 }
