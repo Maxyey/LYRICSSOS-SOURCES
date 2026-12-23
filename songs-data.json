@@ -1,10 +1,10 @@
 {
   "songs": [
     {
-      "id": "1798046867360",
-      "serialNumber": 122,
-      "title": "Rongjayu jwngni gwswa",
-      "composer": "Other Ministry Collections",
+      "id": "1798047949120",
+      "serialNumber": 123,
+      "title": "Prabhu mor sangi re, haay re mor sangi re",
+      "composer": "YouTube Gospel Collection",
       "date": "2026-12-23",
       "composeDate": "2026-12-23",
       "key": "",
@@ -12,11 +12,9 @@
       "version": "",
       "audioType": "audio",
       "audioUrl": "",
-      "tags": [
-        "Christmas"
-      ],
-      "originCategory": "others",
-      "lyrics": "Rongjayu jwngni gwswa\nMwsayw jwngni jiua\nSarijabai Forbu Jisua ----\nHayao fwibai jiuni rajaya -2\n*\nAndaibaimwn, gwdaoswrao nwng gwiaiao\nRaha mwnbai, fwinaikhai nwng\nJwngni rwikati jiuao\nKamsiasw saglwbdwngmwn be buhumao\nFwjang horbai dinwi nwngw\nNwngni bwi gwjwn Srangkhou\nBaknaini de jwng Forbukou\nRujabni Halleluya - Halleluya\n**\nDukutia mengnai swinai nwngswr boibw\nGwjwn hwgwn rongja hwgwn\nJiuni Lama dinthigwn\nNajaoywbla fwthaiywbla be Jisukou\nRongja baja thangnw mwngwn\nSanse swrgw raijwao\nFwidw ~~ O lwgwfwr\nDinwini geder sanao"
+      "tags": [],
+      "originCategory": "youtube",
+      "lyrics": "Prabhu mor sangi re, haay re mor sangi re\nHaay re mor sangi re,\nToke moy khojona, toke moy chahona,\nAau Prabhu mor jeevan mein.\n1. \nAakaash ke dekhona, taare-gan ke dekhona moy\nTor yaad aavi moke re (3)\n2. \nPankshi bhi gaave geet, nadi bhi gaave geet re\nTore geet gaave sobhe re (3)"
     },
     {
       "id": "efc43d16-f7f5-46f9-90c9-78561d38a8ee",
@@ -2525,9 +2523,27 @@
       "key": "",
       "scaleSet": false,
       "originCategory": "others"
+    },
+    {
+      "id": "1798046867360",
+      "serialNumber": 122,
+      "title": "Rongjayu jwngni gwswa",
+      "composer": "Other Ministry Collections",
+      "date": "2026-12-23",
+      "composeDate": "2026-12-23",
+      "lyrics": "Rongjayu jwngni gwswa\nMwsayw jwngni jiua\nSarijabai Forbu Jisua ----\nHayao fwibai jiuni rajaya -2\n*\nAndaibaimwn, gwdaoswrao nwng gwiaiao\nRaha mwnbai, fwinaikhai nwng\nJwngni rwikati jiuao\nKamsiasw saglwbdwngmwn be buhumao\nFwjang horbai dinwi nwngw\nNwngni bwi gwjwn Srangkhou\nBaknaini de jwng Forbukou\nRujabni Halleluya - Halleluya\n**\nDukutia mengnai swinai nwngswr boibw\nGwjwn hwgwn rongja hwgwn\nJiuni Lama dinthigwn\nNajaoywbla fwthaiywbla be Jisukou\nRongja baja thangnw mwngwn\nSanse swrgw raijwao\nFwidw ~~ O lwgwfwr\nDinwini geder sanao",
+      "tags": [
+        "Christmas"
+      ],
+      "audioUrl": "",
+      "audioType": "audio",
+      "version": "",
+      "key": "",
+      "scaleSet": false,
+      "originCategory": "others"
     }
   ],
   "audioData": {},
-  "total": 123,
-  "lastUpdated": "2026-12-23T17:28:58.987Z"
+  "total": 124,
+  "lastUpdated": "2026-12-23T17:45:51.700Z"
 }
